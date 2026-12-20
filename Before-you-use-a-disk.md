@@ -19,19 +19,57 @@ Keep the original safe until you’ve checked what you recovered.
 
 ## The computer asks to format, initialize or repair the disk
 
-**Click Cancel if you want to keep your files or you’re unsure what’s on the disk.**
-Windows may offer to format a disk simply because it can’t read it.
+**If you want to keep the files or you’re unsure what’s on the disk, pause.**
+Match the words on your screen to the examples below. Drive letters, disk
+numbers and button positions can vary. These illustrations show Windows
+prompts you might encounter with different kinds of storage.
+
+### You need to format the disk
+
+**Click Cancel.** Windows may offer to format a disk simply because it
+can’t read it. Formatting sets up a new filing system and can erase
+information needed to find old files.
 
 ![Example Windows prompt asking to format drive A. Choose Cancel, to the right of Format disk.](https://raw.githubusercontent.com/wiki/Jaegermeiste/mountweazle-firmware/images/windows-format-prompt.svg)
 
-*Your drive letter and the way the window looks may be different.*
+### Initialize Disk
 
-Formatting sets up a new filing system and can erase information needed to
-find old files. If you see **Initialize** or **Repair** instead, stop and
-close the prompt. Both can change the disk.
+**Click Cancel, even if a disk and an option are already selected.**
+This is a Disk Management window for setting up a new disk. You don’t
+need to choose between MBR and GPT to read an old floppy. Those are two
+ways of organizing a disk, and initializing it can erase existing data.
 
-Take a picture of the message without
-showing personal information, then [ask for help](Getting-help).
+![Initialize Disk example with Disk 2 checked and GPT selected. Click Cancel to the right of OK.](https://raw.githubusercontent.com/wiki/Jaegermeiste/mountweazle-firmware/images/windows-initialize-disk.svg)
+
+**Disk 2** is just an example. A disk number and a drive letter are
+different labels. The window could be asking about another drive entirely.
+
+### There’s a problem with this drive
+
+**Dismiss the small notification with the X, or let it disappear.**
+You can do this without starting a repair.
+
+![AutoPlay warning about USB Drive H. The X at the top right dismisses the notification.](https://raw.githubusercontent.com/wiki/Jaegermeiste/mountweazle-firmware/images/windows-drive-warning.svg)
+
+### Do you want to scan and fix this drive?
+
+**If Windows is still asking permission, close the window with the X.**
+If you see **Cancel** instead, use that. Windows might say a repair is
+recommended, but a repair can change the information that tells the
+computer where your files are.
+
+![Scan and fix prompt for USB Drive H. Close the window with the X in the upper right before starting a repair.](https://raw.githubusercontent.com/wiki/Jaegermeiste/mountweazle-firmware/images/windows-scan-and-fix.svg)
+
+**Continue without scanning** skips this check. It doesn’t protect the disk
+against changes. If the contents matter, plan a read-only copy before
+trying repairs.
+
+### What if a repair already started?
+
+If you see a progress bar, the examples above no longer apply. Don’t
+pull out the disk, unplug the drive or switch off the computer mid-repair.
+Note the exact message, leave personal details out of any screenshots and
+[ask for help](Getting-help).
 
 ## I only want to try the software
 

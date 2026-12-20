@@ -28,3 +28,7 @@ Keir Fraser and the Greaseweazle community.
 
 **If Windows offers to format a disk you care about, choose Cancel.**
 A computer that can’t read a disk doesn’t know whether it’s empty.
+
+![Example Windows prompt asking to format drive A. Choose Cancel, to the right of Format disk.](https://raw.githubusercontent.com/wiki/Jaegermeiste/mountweazle-firmware/images/windows-format-prompt.svg)
+
+[See the other Windows warnings and what to do](Before-you-use-a-disk)
