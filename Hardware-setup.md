@@ -39,7 +39,7 @@ comes with **USB 5V ENABLE** fitted, which lets USB power the board.
 **For the external power setup shown here, remove the USB 5V ENABLE jumper before connecting
 power.** Keep it somewhere safe. USB-C still carries your data.
 
-![Top view of V4.1 with USB-C at the bottom. The mini Molex is at the upper right. USB 5V ENABLE just below it is shown with the jumper removed. Pin 1 is on the far left of the ribbon socket.](https://raw.githubusercontent.com/wiki/Jaegermeiste/mountweazle-firmware/images/hardware-v41-board.svg?v=2)
+![Top view of V4.1 with USB-C at the bottom. The mini Molex is at the upper right. USB 5V ENABLE just below it is shown with the jumper removed. Pin 1 is on the far left of the ribbon socket.](https://raw.githubusercontent.com/wiki/Jaegermeiste/mountweazle-firmware/images/hardware-v41-jumpers.svg)
 
 The separate **WRITE-ENABLE** jumper controls writing to disks. It doesn’t
 select a power source. Removing it with the power off adds physical write
