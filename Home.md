@@ -1,1 +1,28 @@
-MountWeazle
+# Welcome to MountWeazle
+
+**Have a Greaseweazle and want to see your floppy disks in Windows?**
+That’s the goal of MountWeazle. There isn’t an installable MountWeazle
+release for everyday use yet. You can leave your board exactly as it is.
+
+## What would you like to do?
+
+| I want to… | Start here |
+|---|---|
+| See a floppy drive in File Explorer | [Why there’s no A: or B: yet](What-you-can-do-today) |
+| Save files from an old disk | [Before you use a disk](Before-you-use-a-disk) |
+| Understand a download or find settings | [What’s available today](What-you-can-do-today) |
+| Ask a question or report a problem | [Getting help](Getting-help) |
+
+## How the pieces fit together
+
+Think of a floppy drive as a record player. The disk holds the recording.
+The drive reads it. The Greaseweazle board connects the drive to your
+computer. The little program on the board is called **firmware**.
+
+With regular Greaseweazle firmware, you use a program on your computer
+to talk to the board. MountWeazle aims to add a way for Windows to use
+the drive directly. It’s an independent project built on the work of
+Keir Fraser and the Greaseweazle community.
+
+**If Windows offers to format a disk you care about, choose Cancel.**
+A computer that can’t read a disk doesn’t know whether it’s empty.
