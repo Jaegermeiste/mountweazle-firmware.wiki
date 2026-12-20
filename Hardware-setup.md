@@ -29,6 +29,19 @@ Two cables carry messages. Separate power leads supply the electricity.
   through its **small four-pin floppy power connector (mini Molex)**.
   Give each drive its own power connection from the same supply.
 
+### Installing inside a PC?
+
+- **Power:** Check the spare cables that came with your PC’s ATX power
+  supply first. You may already have a **4-pin Molex-to-floppy (mini Molex)
+  adapter**. If you have a spare full-size Molex plug, these adapters are
+  usually inexpensive. Only use modular power supply cables approved for
+  your exact power supply model.
+- **USB:** We strongly recommend an **internal USB header to USB-C data
+  cable**. It plugs into a spare USB connector on your motherboard, so you
+  won’t have to run a cable out of the case to a rear USB port. Check your
+  motherboard manual for the header type before buying. The board end
+  needs a USB-C plug.
+
 ## Find the right jumper first
 
 **Disconnect USB and switch off and unplug the power supply before touching
