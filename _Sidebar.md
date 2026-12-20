@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/wiki/Jaegermeiste/mountweazle-firmware/images/MountWeazle-Icon-Color.svg" width="64" height="64" alt="MountWeazle">
+
 **MountWeazle guide**
 
 - [Start here](Home)

@@ -1,3 +1,5 @@
+![MountWeazle](https://raw.githubusercontent.com/wiki/Jaegermeiste/mountweazle-firmware/images/MountWeazle-Horizontal-Color.svg)
+
 # Welcome to MountWeazle
 
 **Have a Greaseweazle and want to see your floppy disks in Windows?**
