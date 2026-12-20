@@ -38,7 +38,9 @@ You haven’t missed a setup step if you can’t see one.
 Check [MountWeazle releases](https://github.com/Jaegermeiste/mountweazle-firmware/releases)
 for a version that explicitly supports your board and intended use.
 An empty list means there’s nothing to install from this project.
-Greaseweazle V4.1 and Windows 11 are the first targets. Neither a particular
-drive letter nor support for every disk format is guaranteed.
+**MountWeazle requires Greaseweazle V4.1.** MountWeazle has not been designed
+for or validated on older hardware revisions. Testing on V4.1 and Windows 11
+is still underway. See [Hardware setup](Hardware-setup) to identify the board.
+Neither a particular drive letter nor support for every disk format is guaranteed.
 
 [Back to the guide](Home) · [Before you use a disk](Before-you-use-a-disk)
