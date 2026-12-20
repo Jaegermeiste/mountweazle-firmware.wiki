@@ -31,7 +31,6 @@
     </g>
     <path d="M465 234v102m20-102v102" stroke="#ddd2b4" stroke-width="7" stroke-dasharray="6 12"/>
     <rect x="455" y="282" width="20" height="35" rx="3" fill="#ffbf52"/>
-    <text x="447" y="288" font-size="13" text-anchor="end" fill="white">WRITE-</text><text x="447" y="307" font-size="13" text-anchor="end" fill="white">ENABLE</text>
     <rect x="595" y="181" width="50" height="63" rx="9" fill="none" stroke="#ffbf52" stroke-width="4"/>
     <circle cx="620" cy="201" r="5" fill="#eee0bf"/><circle cx="620" cy="223" r="5" fill="#eee0bf"/>
     <rect x="568" y="359" width="54" height="36" rx="5" fill="#acc1c5"/>
@@ -50,7 +49,11 @@
       <text x="713" y="269">Jumper removed</text>
       <text x="713" y="293">for external</text>
       <text x="713" y="317">board power</text>
-      <text x="25" y="431">Top view · Simplified V4.1 layout</text>
+      <text x="25" y="430">V4.1 · Top view</text>
     </g>
+    <path d="M465 395V315m-8 9 8-9 8 9" stroke="#fff" stroke-width="7" fill="none" stroke-linejoin="round"/>
+    <path d="M465 395V315m-8 9 8-9 8 9" stroke="#23383d" stroke-width="3" fill="none" stroke-linejoin="round"/>
+    <rect x="291" y="395" width="221" height="47" rx="8" fill="#23383d"/>
+    <text x="401" y="426" font-weight="bold" font-size="21" fill="#fff" text-anchor="middle">WRITE-ENABLE</text>
   </g>
 </svg>
