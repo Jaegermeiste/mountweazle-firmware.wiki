@@ -15,7 +15,11 @@ handy for connector orientation, jumper settings and unusual drives.
 
 ## What plugs into what?
 
-The little green board translates between the computer and the floppy drive.
+**Green or purple?** We use green in the diagrams for clarity. These
+instructions apply equally to green and purple Greaseweazle V4.1 boards.
+Check the **V4.1** marking printed on the board to confirm its revision.
+
+The board translates between the computer and the floppy drive.
 Two cables carry messages. Separate power leads supply the electricity.
 
 ![A computer talks to Greaseweazle V4.1 over USB-C. A 34-pin ribbon connects the board to one or two drives. One external supply powers the board and the drives on separate leads.](https://raw.githubusercontent.com/wiki/Jaegermeiste/mountweazle-firmware/images/hardware-connections.svg)
