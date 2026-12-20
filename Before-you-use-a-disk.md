@@ -19,9 +19,18 @@ Keep the original safe until you’ve checked what you recovered.
 
 ## The computer asks to format, initialize or repair the disk
 
-Choose **Cancel** if you want the contents. Formatting sets up a new
-filing system and can erase information needed to find old files.
-Repair can also change the disk. Take a picture of the message without
+**Click Cancel if you want to keep your files or you’re unsure what’s on the disk.**
+Windows may offer to format a disk simply because it can’t read it.
+
+![Example Windows prompt asking to format drive A. Choose Cancel, to the right of Format disk.](https://raw.githubusercontent.com/wiki/Jaegermeiste/mountweazle-firmware/images/windows-format-prompt.svg)
+
+*Your drive letter and the way the window looks may be different.*
+
+Formatting sets up a new filing system and can erase information needed to
+find old files. If you see **Initialize** or **Repair** instead, stop and
+close the prompt. Both can change the disk.
+
+Take a picture of the message without
 showing personal information, then [ask for help](Getting-help).
 
 ## I only want to try the software
