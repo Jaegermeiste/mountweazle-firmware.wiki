@@ -34,12 +34,12 @@ Two cables carry messages. Separate power leads supply the electricity.
 **Disconnect USB and switch off and unplug the power supply before touching
 any cables or jumpers.** Unplugging USB alone can leave the board powered.
 
-A jumper is a tiny removable cap that joins two pins. The board normally
+A jumper is a small removable piece that joins two pins. The board normally
 comes with **USB 5V ENABLE** fitted, which lets USB power the board.
-**For the external power setup shown here, remove that cap before connecting
+**For the external power setup shown here, remove the USB 5V ENABLE jumper before connecting
 power.** Keep it somewhere safe. USB-C still carries your data.
 
-![Top view of V4.1 with USB-C at the bottom. The mini Molex is at the upper right. USB 5V ENABLE just below it is shown with the cap removed. Pin 1 is on the far left of the ribbon socket.](https://raw.githubusercontent.com/wiki/Jaegermeiste/mountweazle-firmware/images/hardware-v41-board.svg)
+![Top view of V4.1 with USB-C at the bottom. The mini Molex is at the upper right. USB 5V ENABLE just below it is shown with the jumper removed. Pin 1 is on the far left of the ribbon socket.](https://raw.githubusercontent.com/wiki/Jaegermeiste/mountweazle-firmware/images/hardware-v41-board.svg?v=2)
 
 The separate **WRITE-ENABLE** jumper controls writing to disks. It doesn’t
 select a power source. Removing it with the power off adds physical write
@@ -48,7 +48,7 @@ protection when you want to preserve an old disk.
 ## Connect everything with the power off
 
 1. **Leave the drives empty.** Check the board says V4.1 and the
-   **USB 5V ENABLE** cap is off.
+   **USB 5V ENABLE** jumper is off.
 2. **Connect the ribbon.** Match the striped edge to **pin 1** at both
    ends. On V4.1, pin 1 is at the end farthest from the mini Molex.
    Check the drive’s own marking too. The connectors can face opposite
