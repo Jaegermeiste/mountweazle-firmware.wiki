@@ -24,12 +24,12 @@ Two cables carry messages. Separate power leads supply the electricity.
 
 ![A computer talks to Greaseweazle V4.1 over USB-C. A 34-pin ribbon connects the board to one or two drives. One external supply powers the board and the drives on separate leads.](https://raw.githubusercontent.com/wiki/Jaegermeiste/mountweazle-firmware/images/hardware-connections.svg)
 
-- **Computer to board:** a USB data cable with a USB-C plug at the board.
+- **Computer to board:** a USB data cable with a USB-C plug at the board end.
   A charge-only cable won’t work.
 - **Board to drive:** a wide, flat 34-pin floppy ribbon cable. This cable
   carries signals. It won’t power the motor.
 - **Power supply to board and drives:** MountWeazle recommends **one shared
-  external supply**, such as a suitable PC power supply. Power the V4.1
+  ATX power supply**. Power the V4.1
   through its **small four-pin floppy power connector (mini Molex)**.
   Give each drive its own power connection from the same supply.
 
@@ -43,8 +43,10 @@ Two cables carry messages. Separate power leads supply the electricity.
 - **USB:** We strongly recommend an **internal USB header to USB-C data
   cable**. It plugs into a spare USB connector on your motherboard, so you
   won’t have to run a cable out of the case to a rear USB port. Check your
-  motherboard manual for the header type before buying. The board end
-  needs a USB-C plug.
+  motherboard manual for the header type before buying. A USB-2 header
+  (usually a black rectangle with 9 pins) is perfectly fine - there is no
+  speed or throughput advantage to using a USB-3.x header (or beyond).
+  The Greaseweazle board end needs a USB-C plug.
 
 ## Find the right jumper first
 
