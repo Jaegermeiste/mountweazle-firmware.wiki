@@ -35,18 +35,42 @@ Two cables carry messages. Separate power leads supply the electricity.
 
 ### Installing inside a PC?
 
-- **Power:** Check the spare cables that came with your PC’s ATX power
-  supply first. You may already have a **4-pin Molex-to-floppy (mini Molex)
-  adapter**. If you have a spare full-size Molex plug, these adapters are
-  usually inexpensive. Only use modular power supply cables approved for
-  your exact power supply model.
-- **USB:** We strongly recommend an **internal USB header to USB-C data
-  cable**. It plugs into a spare USB connector on your motherboard, so you
-  won’t have to run a cable out of the case to a rear USB port. Check your
-  motherboard manual for the header type before buying. A USB-2 header
-  (usually a black rectangle with 9 pins) is perfectly fine - there is no
-  speed or throughput advantage to using a USB-3.x header (or beyond).
-  The Greaseweazle board end needs a USB-C plug.
+#### Which internal USB cable should I buy?
+
+We strongly recommend an **internal USB header to USB-C data
+cable**. It plugs into a spare USB connector on your motherboard, so you
+won’t have to run a cable out of the case to a rear USB port. Check your
+motherboard manual for the header type before buying. A USB-2 header
+(usually a black rectangle with 9 pins) is perfectly fine - there is no
+speed or throughput advantage to using a USB-3.x header (or beyond).
+The Greaseweazle board end needs a USB-C plug.
+
+A **header** is a connector inside your PC. Look for **USB** on the
+motherboard and check the diagram in its manual. Other connectors
+can look similar. Match the shape and the missing pin, since colors
+and USB version names vary.
+
+![The recommended USB 2.0 motherboard header has nine exposed pins. USB 3.0 has 19 pins inside a frame. A front USB-C Type-E header has a keyed slot. The cable needs a USB-C plug at the board end.](https://raw.githubusercontent.com/wiki/Jaegermeiste/mountweazle-firmware/images/hardware-usb.svg)
+
+If you have the nine-pin header shown on the left, search for
+**9-pin USB 2.0 motherboard header to USB-C male data cable**.
+The flat end with holes goes on the motherboard. The USB-C plug goes
+into the Greaseweazle.
+
+#### Which power plug do I need?
+
+![Mini Molex has four small square holes and fits the V4.1 and most 3½-inch drives. The larger Molex has four round holes and fits many 5¼-inch drives. SATA power has an L-shaped slot.](https://raw.githubusercontent.com/wiki/Jaegermeiste/mountweazle-firmware/images/hardware-power.svg)
+
+Look at the **drive end** of the power lead. The small four-hole plug
+is also called **mini Molex**, **Berg** or **SP4**. The larger four-hole
+plug is often called **Molex** or **LP4**. A SATA power plug won’t
+connect directly to either floppy power socket.
+
+Check the spare cables that came with your PC’s ATX power
+supply first. You may already have a **4-pin Molex-to-floppy (mini Molex)
+adapter**. If you have a spare full-size Molex plug, these adapters are
+usually inexpensive. Only use modular power supply cables approved for
+your exact power supply model.
 
 ## Find the right jumper first
 
@@ -85,11 +109,30 @@ protection when you want to preserve an old disk.
 
 ## Which plug do I use on a twisted ribbon?
 
-For a typical PC drive with standard jumper settings, plug the controller
-into the single end. The drive connector **after the twist** is usually
-drive A. If you have two drives, the connector **before the twist** is
-usually drive B. These names describe the cable positions. They don’t
-guarantee Windows will assign those letters.
+![Follow the ribbon from the V4.1 board to B before the twist and A after it. Each pair offers a card-edge slot for a typical 5¼-inch drive and a 34-hole socket for a typical 3½-inch drive. Use only one connector per pair.](https://raw.githubusercontent.com/wiki/Jaegermeiste/mountweazle-firmware/images/hardware-ribbon.svg)
+
+**One drive?** Start at the single end marked V4.1 in the picture.
+Follow the striped edge past the twist and use the **A:** position
+at the far end. The stripe marks pin 1 and stays straight. Only a
+small group of wires twists.
+
+**Two drives?** Connect the second drive to the **B:** position
+between the board and the twist.
+
+On a five-plug ribbon like this one, choose **one plug from each pair**
+you use. The two plugs at the same position are alternatives for the
+same drive.
+
+- If the drive has **two rows of pins**, use the **header socket**
+  with two rows of holes. This is common on 3½-inch drives.
+- If the drive has a **flat circuit board edge with metal contacts**,
+  use the **card-edge slot**. This is common on 5¼-inch drives.
+
+A three-plug ribbon has just one plug at each drive position. The twist
+still tells you which is A: and which is B:.
+
+These are the usual PC cable positions with standard drive jumper
+settings. Windows may assign different letters.
 
 With a straight cable, a combination drive or older equipment, check the
 [drive selection guide](https://github.com/keirf/greaseweazle/wiki/Drive-Select).
