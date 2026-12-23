@@ -20,6 +20,10 @@ No. There’s no MountWeazle setup step, drive profile or settings file
 you need to create today. You don’t need to switch firmware or change
 Windows security settings to follow development.
 
+If a disk shows up but won’t eject, [learn why it might be busy](Background-search-and-safe-eject).
+The search settings in that guide are optional. They won’t make a
+missing drive appear.
+
 If you see references to a **diagnostic drive**, that’s a planned place
 to check the board and its settings. It’s separate from your floppy.
 You haven’t missed a setup step if you can’t see one.
@@ -29,18 +33,17 @@ You haven’t missed a setup step if you can’t see one.
 - **M0** was a feasibility check. The team could build the original
   Greaseweazle 1.8 software and try out the building blocks for new code.
   That didn’t update anyone’s board.
-- **M1** is development work on how the computer and board talk. Some
-  tests use pretend disks made from computer memory or files. A passing
-  test doesn’t mean a real floppy has been read or written.
+- **M1** is development work on how the computer and board talk. You may
+  see the term **simulated disk**. That means the computer or board
+  uses memory or a file to stand in for a real floppy.
 - **A release** is a download the project deliberately publishes for
   a stated purpose. Files attached to automated tests are for development.
 
 Check [MountWeazle releases](https://github.com/Jaegermeiste/mountweazle-firmware/releases)
 for a version that explicitly supports your board and intended use.
 An empty list means there’s nothing to install from this project.
-**MountWeazle requires Greaseweazle V4.1.** MountWeazle has not been designed
-for or validated on older hardware revisions. Testing on V4.1 and Windows 11
-is still underway. See [Hardware setup](Hardware-setup) to identify the board.
+**MountWeazle requires Greaseweazle V4.1.** Older revisions aren’t
+supported. See [Hardware setup](Hardware-setup) to identify the board.
 Neither a particular drive letter nor support for every disk format is guaranteed.
 
 [Back to the guide](Home) · [Before you use a disk](Before-you-use-a-disk)

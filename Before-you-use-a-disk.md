@@ -71,6 +71,12 @@ pull out the disk, unplug the drive or switch off the computer mid-repair.
 Note the exact message, leave personal details out of any screenshots and
 [ask for help](Getting-help).
 
+## I’m finished. Can I unplug the drive?
+
+Save your work, close the files and choose **Eject**. If the computer
+says the disk is busy, leave the cable connected and
+[follow the safe eject guide](Background-search-and-safe-eject).
+
 ## I only want to try the software
 
 No floppy is needed to explore this guide. Keep irreplaceable disks

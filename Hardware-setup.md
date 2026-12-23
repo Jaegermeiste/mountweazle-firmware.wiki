@@ -1,8 +1,8 @@
 # Connecting your floppy drives
 
 **MountWeazle requires a Greaseweazle V4.1 board.** Look for **Greaseweazle V4.1**
-printed on the board itself. MountWeazle was not designed for or validated
-on any older revision, including V4.0. If the marking differs or you’re
+printed on the board itself. Older revisions, including V4.0,
+aren’t supported. If the marking differs or you’re
 unsure, stop here and [ask for help](Getting-help). A firmware update
 can’t change the hardware revision.
 
@@ -101,5 +101,11 @@ With stock Greaseweazle firmware, Windows may list a serial device instead.
 [Here’s why a drive letter may be missing](What-you-can-do-today).
 If nothing appears, check for a data-capable USB cable and remember that
 the external supply must be on when the USB power jumper is off.
+
+## Before disconnecting the USB cable
+
+If your computer shows a disk, [eject it safely](Background-search-and-safe-eject)
+before unplugging the board. Ejecting a disk doesn’t switch off the
+board’s separate power supply.
 
 [Before you use a disk](Before-you-use-a-disk) · [Getting help](Getting-help) · [Start here](Home)

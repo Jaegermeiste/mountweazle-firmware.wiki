@@ -6,8 +6,8 @@
 That’s the goal of MountWeazle. There isn’t an installable MountWeazle
 release for everyday use yet. You can leave your board exactly as it is.
 
-**MountWeazle requires Greaseweazle V4.1.** Older boards were never
-design or validation targets for MountWeazle. V4.1 testing is still underway.
+**MountWeazle requires Greaseweazle V4.1.** Older versions of the board
+aren’t supported.
 
 ## What would you like to do?
 
@@ -16,6 +16,7 @@ design or validation targets for MountWeazle. V4.1 testing is still underway.
 | Connect a floppy drive and choose a power supply | [Hardware setup](Hardware-setup) |
 | See a floppy drive in File Explorer | [Why there’s no A: or B: yet](What-you-can-do-today) |
 | Save files from an old disk | [Before you use a disk](Before-you-use-a-disk) |
+| Unplug a drive when my computer says “disk busy” | [How to eject safely](Background-search-and-safe-eject) |
 | Understand a download or find settings | [What’s available today](What-you-can-do-today) |
 | Ask a question or report a problem | [Getting help](Getting-help) |
 

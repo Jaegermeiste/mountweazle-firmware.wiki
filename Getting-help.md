@@ -1,5 +1,11 @@
 # Getting help
 
+## My computer says the disk is busy
+
+Leave the cable connected. [Try these safe eject steps](Background-search-and-safe-eject).
+If you still need help, tell us what the message says and which apps
+you’ve already closed.
+
 ## Which project do I need?
 
 - **I use the original Greaseweazle software.** Start with the
