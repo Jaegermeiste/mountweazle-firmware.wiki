@@ -15,6 +15,7 @@ aren’t supported.
 |---|---|
 | Connect a floppy drive and choose a power supply | [Hardware setup](Hardware-setup) |
 | See a floppy drive in File Explorer | [Why there’s no A: or B: yet](What-you-can-do-today) |
+| Find a drive that’s missing from the sidebar | [Finding floppy drives in Explorer](Finding-floppy-drives-in-Explorer) |
 | Save files from an old disk | [Before you use a disk](Before-you-use-a-disk) |
 | Unplug a drive when my computer says “disk busy” | [How to eject safely](Background-search-and-safe-eject) |
 | Understand a download or find settings | [What’s available today](What-you-can-do-today) |

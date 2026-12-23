@@ -14,6 +14,8 @@ MountWeazle is working on that translation. A missing A: or B: with a
 standard Greaseweazle is expected. Changing a drive letter or formatting
 the disk won’t add that translation.
 
+If Windows already recognizes your floppy drive but you can’t find it in the sidebar, [see where to look in File Explorer](Finding-floppy-drives-in-Explorer).
+
 ## Do I need to install or configure anything?
 
 No. There’s no MountWeazle setup step, drive profile or settings file
